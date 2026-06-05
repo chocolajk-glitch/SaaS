@@ -217,10 +217,15 @@ function BillingContent() {
               </div>
               <div className="flex items-baseline gap-2">
                 <span className="text-3xl font-bold text-neutral-900">
-                  ¥{cycle === "yearly" ? "82" : "99"}
+                  ¥99
                 </span>
                 <span className="text-neutral-500">/月</span>
               </div>
+              {cycle === "yearly" && (
+                <p className="text-xs text-neutral-500 mt-1">
+                  按年付费 ¥990/年(节省 ¥198)
+                </p>
+              )}
               {subscription.current_period_end && (
                 <div className="mt-3 flex items-center gap-2 text-sm text-neutral-600">
                   <Calendar className="w-4 h-4" />
